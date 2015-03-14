@@ -40,6 +40,7 @@ You might also want to add one or more reception signs, inside or outside the ho
 This is what it would change to:
 
 ![Reception Sign](http://s5.postimg.org/tdf4l79hz/Reception_Sign.png)
+
 Don't worry, reception signs update themselves every two minutes to have an accurate count of total and free rooms.
 
 * You can now exit HCM by typing _/Hotels cm exit_. Your inventory and armour will be restored.

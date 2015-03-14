@@ -1,16 +1,16 @@
 # Commands
 
-* _/hotels_ - Shows how to access other features
-* _/hotels help_ - Shows help pages
-* _/hotels list <world>_ - Lists all hotels in current/specified world
-* _/hotels rlist [hotel] <world>_ - Lists all rooms in specified hotel in current/specified world
-* _/hotels check <player>_ - Lists all rooms rented by you/specified player
-* _/hotels cm [enter/exit]_ - Enter/exit hotels creation mode
-* _/hotels cm reset_ - Resets inventory files in case something goes wrong
-* _/hotels create [hotelname]_ - Create a hotel with current selection
-* _/hotels room [hotelname] [roomnum]_ - Create room with current selection within specified hotel
-* _/hotels delete [hotelname]_ - Delete specified hotel
-* _/hotels delr [hotelname] [roomnum]_ - Deletes specified room
-* _/hotels rename [oldname] [newname]_ - Renames specified hotel
-* _/hotels renum [hotelname] [oldnum] [newnum]_ - Renumbers specified room
-* _/hotels remove [hotelname] [playername]_ - Removes specified player from being owner of specified room
+* **/hotels** - Shows how to access other features
+* **/hotels help** - Shows help pages
+* **/hotels list <world>** - Lists all hotels in current/specified world
+* **/hotels rlist [hotel] <world>** - Lists all rooms in specified hotel in current/specified world
+* **/hotels check <player>** - Lists all rooms rented by you/specified player
+* **/hotels cm [enter/exit]** - Enter/exit hotels creation mode
+* **/hotels cm reset** - Resets inventory files in case something goes wrong
+* **/hotels create [hotelname]** - Create a hotel with current selection
+* **/hotels room [hotelname] [roomnum]** - Create room with current selection within specified hotel
+* **/hotels delete [hotelname]** - Delete specified hotel
+* **/hotels delr [hotelname] [roomnum]** - Deletes specified room
+* **/hotels rename [oldname] [newname]** - Renames specified hotel
+* **/hotels renum [hotelname] [oldnum] [newnum]** - Renumbers specified room
+* **/hotels remove [hotelname] [playername]** - Removes specified player from being owner of specified room

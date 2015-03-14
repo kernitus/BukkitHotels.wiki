@@ -1,6 +1,5 @@
-Here you can find information on how to use the plugin.
-
 # How to use it
+## Here you can find information on how to use the plugin.
 
 * You can follow through this guide in-game by typing /hotels help
 
@@ -19,20 +18,21 @@ Here you can find information on how to use the plugin.
         (The sign doesn't have to be in front of the room but it has to be in the defined hotel area)
 
 This is the formatting for the signs:
-[ATTACH=full]13856[/ATTACH]
+
+![Sign Formatting](http://s5.postimg.org/imrhzivvb/Hotels_Sign_Formatting.png)
 Here is an example of what you could put:
-[ATTACH=full]13857[/ATTACH]
+![Example Formatting](http://s5.postimg.org/42af4p0wn/Hotels_Sign_Example.png)
 This would be changed to:
-[ATTACH=full]12478[/ATTACH]
+![Normal Sign](http://s5.postimg.org/65kucd0pj/Hotels_Sign_Vacant.png)
 And when somebody were to rent it:
-[ATTACH=full]12479[/ATTACH]
+![Rented Sign](http://s5.postimg.org/f4fi34uzb/Hotels_Sign_Taken.png)
 You might also want to add one or more reception signs, inside or outside the hotel. This is the formatting:
-[ATTACH=full]13859[/ATTACH]
+![Reception Sign Formatting](http://s5.postimg.org/5xx7fupqv/Reception_Sign_Formatting.png)
 This is what it would change to:
-[ATTACH=full]13855[/ATTACH]
+![Reception Sign](http://s5.postimg.org/tdf4l79hz/Reception_Sign.png)
 Don't worry, reception signs update themselves every two minutes to have an accurate count of total and free rooms.
 
 * You can now exit HCM by typing /Hotels cm exit. Your inventory and armour will be restored.
 
 Video Showcase (a bit outdated, but still valid)
-[MEDIA=youtube]L9j2aJHh-CQ[/MEDIA]
+https://youtu.be/L9j2aJHh-CQ

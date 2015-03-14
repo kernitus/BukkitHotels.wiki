@@ -1,5 +1,5 @@
 # How to use it
-## Here you can find information on how to use the plugin.
+### Here you can find information on how to use the plugin.
 
 * You can follow through this guide in-game by typing /hotels help
 
@@ -20,18 +20,23 @@
 This is the formatting for the signs:
 
 ![Sign Formatting](http://s5.postimg.org/imrhzivvb/Hotels_Sign_Formatting.png)
+
 Here is an example of what you could put:
 
 ![Example Formatting](http://s5.postimg.org/42af4p0wn/Hotels_Sign_Example.png)
+
 This would be changed to:
 
 ![Normal Sign](http://s5.postimg.org/65kucd0pj/Hotels_Sign_Vacant.png)
+
 And when somebody were to rent it:
 
 ![Rented Sign](http://s5.postimg.org/f4fi34uzb/Hotels_Sign_Taken.png)
+
 You might also want to add one or more reception signs, inside or outside the hotel. This is the formatting:
 
 ![Reception Sign Formatting](http://s5.postimg.org/5xx7fupqv/Reception_Sign_Formatting.png)
+
 This is what it would change to:
 
 ![Reception Sign](http://s5.postimg.org/tdf4l79hz/Reception_Sign.png)

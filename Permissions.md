@@ -15,5 +15,5 @@
 * **hotels.rename** - Allows you to rename a hotel and connected rooms and signs
 * **hotels.renumber** - Allows you to renumber a room and connected signs
 
-**Bold permissions**: Ideally you should only be giving these to admins.
+**Bold permissions**: Ideally you should only be giving these to admins.  
 _Italics permissions_: Ideally you should be giving these to normal players.

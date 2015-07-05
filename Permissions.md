@@ -10,7 +10,7 @@
 * **hotels.commands** - Allows you to use hotels commands
     * _hotels.list.hotels_ - Allows you to see a list of all hotels
     * _hotels.list.rooms_ - Allows you to see a list of all rooms in specified hotel
-* _hotels.check_ - Allows you to see stats about your rented rooms
+* **hotels.check** - Allows you to see stats about your rented rooms
 * **hotels.check.others** - Allows you to see stats about other player's rented rooms
 * **hotels.rename** - Allows you to rename a hotel and connected rooms and signs
 * **hotels.renumber** - Allows you to renumber a room and connected signs

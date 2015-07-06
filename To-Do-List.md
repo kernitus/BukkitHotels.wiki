@@ -6,7 +6,7 @@
 * **Other Stuff:**
 *     Auto close doors
 *     Max rooms a single player can own
-*     Being able to extend your rent
+*     Being able to extend your rent (with limit to how many times)
 *     Multiple room owners
 * **Extra Stuff:** (to be added after full release)
 *     Pre-built hotels

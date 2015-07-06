@@ -23,9 +23,10 @@ This is the formatting for the signs:
 
 Here is an example of what you could put:  
 
-You can have the cost use abbreviation codes t=10 h=100 k=1000 m=1000000 b=1000000000
+You can have the cost use abbreviation codes  
+**t**=10 **h**=100 **k**=1000 **m**=1000000 **b**=1000000000
 
-You can have the time use codes d=days h=hours m=minutes
+You can have the time use codes **d**=days **h**=hours **m**=minutes
 
 ![Example Formatting](http://s5.postimg.org/42af4p0wn/Hotels_Sign_Example.png)
 

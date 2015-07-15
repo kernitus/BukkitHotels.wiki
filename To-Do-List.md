@@ -3,11 +3,13 @@
 * **Sign Stuff:**
 * **Various Commands:**
 *     Command for tp to your room and others'
+*     Command to reload all configs
 * **Other Stuff:**
 *     Auto close doors
-*     Max rooms a single player can own
-*     Being able to extend your rent (with limit to how many times)
-*     Multiple room owners
+*     Server and player owned hotels. Server can sell hotels to players and players to player. Players (if set in config) need an admin to review their hotel and accept it as valid for use. Players get revenue on rents, with configurable taxes.
+* Players can sell their rooms to other players
+* Room service: Everyday in a specific chest in player room some items will appear. This is set per-hotel
+* VIP permissions and special rooms, for admins and special players only to be allowed into rooms
 * **Extra Stuff:** (to be added after full release)
 *     Pre-built hotels
 

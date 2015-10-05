@@ -7,6 +7,8 @@
 * _hotels.sign.use_ - Allows you to use hotel room signs
 * **hotels.delete** - Allows you to delete hotels and connected rooms and signs
 * **hotels.delete.rooms** - Allows you to delete rooms and connected signs
+* **hotels.remove** - Allows you to remove a player as a renter of a room
+* **hotels.rent** - Allows you to rent rooms through command
 * **hotels.commands** - Allows you to use hotels commands
     * _hotels.list.hotels_ - Allows you to see a list of all hotels
     * _hotels.list.rooms_ - Allows you to see a list of all rooms in specified hotel

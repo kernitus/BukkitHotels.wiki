@@ -5,14 +5,14 @@
 
 * Make your hotel and rooms.
 
-* Type _/hotels cm enter_ to enter Hotel Creation Mode
+* Type _/hotels [creationmode|cm] [enter]_ to enter Hotel Creation Mode
 
 * Take your WorldEdit wand and left click one corner of the hotel structure and right click the opposite corner OR use a Polygonal selection by doing _//sel poly_, left clicking the first point and right clicking all others (all on the same y level) then using the _//expand [up|down] <amount>_ to encompass your hotel
 
-* Type _/hotels create nameOfHotel_
+* Type _/hotels [create|c] <hotelName>_
 
 * Now select one of the rooms and type:
-    _/hotels room nameOfHotel roomNumber_
+    _/hotels [room] <hotelName> <roomNumber>_
 
 * Take the Epic Sign and place a sign in the following way:
         (The sign doesn't have to be in front of the room but it has to be in the defined hotel area)

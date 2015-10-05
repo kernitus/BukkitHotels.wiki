@@ -7,7 +7,7 @@
 
 * Type _/hotels cm enter_ to enter Hotel Creation Mode
 
-* Take your WorldEdit wand and left click one corner of the hotel structure and right click the opposite corner
+* Take your WorldEdit wand and left click one corner of the hotel structure and right click the opposite corner OR use a Polygonal selection by doing _//sel poly_, left clicking the first point and right clicking all others (all on the same y level) then using the _//expand [up|down] <amount>_ to encompass your hotel
 
 * Type _/hotels create nameOfHotel_
 

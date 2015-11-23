@@ -2,7 +2,6 @@
 * **Hotel Creation Mode:**
 * **Sign Stuff:**
 * **Various Commands:**
-*     Command to reload all configs
 * **Other Stuff:**
 *     Auto close doors
 *     Server and player owned hotels. Server can sell hotels to players and players to player. Players (if set in config) need an admin to review their hotel and accept it as valid for use. Players get revenue on rents, with configurable taxes.

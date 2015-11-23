@@ -2,7 +2,6 @@
 * **Hotel Creation Mode:**
 * **Sign Stuff:**
 * **Various Commands:**
-*     Command for tp to your room and others'
 *     Command to reload all configs
 * **Other Stuff:**
 *     Auto close doors

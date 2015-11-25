@@ -16,3 +16,5 @@
 * **/hotels remove [hotelname] [playername]** - Removes specified player from being owner of specified room
 * **/hotels friend [add|remove] [hotelname] [roomnum] [playername]** - Adds/removes player from the friend list for specified rented room - Player will be able to access the room like the owner
 * **/hotels friend [list] [hotelname] [roomnum]** - Lists players inn the friend list for specified rented room
+* **/hotels sethome** - Allows you to set a hotel home and default room home if in creation mode, else a user home for their rented room
+* **/hotels home [hotelname] <roomnum>** - Allows you to teleport to a hotel or room home

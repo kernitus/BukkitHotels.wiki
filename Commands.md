@@ -14,7 +14,7 @@
 |**/hotels check <player>**|User|Lists all rooms rented by you/specified player
 |**/hotels creationmode/cm [enter/exit]**|Admin|Enter/exit hotels creation mode
 |**/hotels creationmode/cm reset**|Admin|Resets inventory files in case something goes wrong
-|**/hotels create|c [hotelname]**|Admin|Create a hotel with current selection
+|**/hotels create/c [hotelname]**|Admin|Create a hotel with current selection
 |**/hotels room [hotelname] [roomnum]**|Admin|Create room with current selection within specified hotel
 |**/hotels delete [hotelname]**|Admin|Delete specified hotel
 |**/hotels delr [hotelname] [roomnum]**|Admin|Deletes specified room

@@ -56,7 +56,7 @@ Don't worry, reception signs update themselves every two minutes to have an accu
 
 * You can now exit HCM by typing _/Hotels cm exit_. Your inventory and armour will be restored.
 
-Video Showcase (a bit outdated, but still valid)
+### Video Showcase (a bit outdated, but still valid)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=L9j2aJHh-CQ
 " target="_blank"><img src="http://img.youtube.com/vi/L9j2aJHh-CQ/0.jpg" 

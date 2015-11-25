@@ -2,7 +2,7 @@
 
 |Permission|User/Admin|Description
 |:------------|:-----:|:-----------
-|**hotels.**|Admin|Access to all Hotels commands
+|**hotels.***|Admin|Access to all Hotels commands
 |**hotels.createmode**|Admin|Allows you to enter hotel creation mode
 |**hotels.create**|Admin|Allows you to create a hotel
 |**hotels.sign.create**|Admin|Allows you to create hotel room signs

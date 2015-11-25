@@ -1,5 +1,4 @@
 # How to set up a hotel
-### Here you can find information on how to use the plugin.
 
 * You can follow through this guide in-game by typing /hotels help
 

@@ -2,9 +2,11 @@
 
 * You can follow through this guide in-game by typing /hotels help
 
-* Make your hotel and rooms.
+### Enter Hotels Creation Mode
 
 * Type _/hotels [creationmode|cm] [enter]_ to enter Hotel Creation Mode
+
+### Making hotel and rooms
 
 * Take your WorldEdit wand and left click one corner of the hotel structure and right click the opposite corner OR use a Polygonal selection by doing _//sel poly_, left clicking the first point and right clicking all others (all on the same y level) then using the _//expand [up|down] <amount>_ to encompass your hotel
 
@@ -12,6 +14,8 @@
 
 * Now select one of the rooms and type:
     _/hotels [room] <hotelName> <roomNumber>_
+
+### Placing signs
 
 * Take the Epic Sign and place a sign in the following way:
         (The sign doesn't have to be in front of the room but it has to be in the defined hotel area)
@@ -47,6 +51,8 @@ This is what it would change to:
 ![Reception Sign](http://s5.postimg.org/tdf4l79hz/Reception_Sign.png)
 
 Don't worry, reception signs update themselves every two minutes to have an accurate count of total and free rooms.
+
+### Exiting Hotels Creation Mode
 
 * You can now exit HCM by typing _/Hotels cm exit_. Your inventory and armour will be restored.
 

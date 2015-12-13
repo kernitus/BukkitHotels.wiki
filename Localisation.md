@@ -2,8 +2,9 @@
 
 ## How to change language
 
-Go to the config.yml and change the value of **language:** to any of the available languages.  
-If you have modified the locale and don't want the plugin to interfere with it, change the value to _custom_
+Go to the config.yml and change the value of **language:** to any of the available languages.
+
+If you have modified the locale and don't want the plugin to interfere with it, set the value to _custom_
 
 ## Add a new language
 

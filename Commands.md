@@ -5,8 +5,8 @@
 |**/hotels**     | Admin | Shows how to access other features
 |**/hotels help**      | Admin      |   Shows help pages
 |**/hotels commands** | User      |    Shows available commands (depending on permissions)
-|**/hotels friend [add/remove] [hotelname] [roomnum] [playername]**|User|Adds/removes player from the friend list for specified rented room - Player will be able to access the room like the owner
-|**/hotels friend [list] [hotelname] [roomnum]**|User|Lists players in the friend list for specified rented room
+|**/hotels friend/f [add/remove] [hotelname] [roomnum] [playername]**|User|Adds/removes player from the friend list for specified rented room - Player will be able to access the room like the owner
+|**/hotels friend/f [list] [hotelname] [roomnum]**|User|Lists players in the friend list for specified rented room
 |**/hotels sethome**|User|Allows you to set a hotel home and default room home if in creation mode, else a user home for their rented room
 |**/hotels home/hm [hotelname] <roomnum>**|User|Allows you to teleport to a hotel or room home
 |**/hotels list <world>**|User|Lists all hotels in current/specified world

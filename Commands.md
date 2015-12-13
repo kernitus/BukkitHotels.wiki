@@ -18,7 +18,7 @@
 |**/hotels room [hotelname] [roomnum]**|Admin|Create room with current selection within specified hotel
 |**/hotels delete [hotelname]**|Admin|Delete specified hotel
 |**/hotels delr [hotelname] [roomnum]**|Admin|Deletes specified room
-|**/hotels rename [oldname] [newname]**|Admin|Renames specified hotel
+|**/hotels rename/ren [oldname] [newname]**|Admin|Renames specified hotel
 |**/hotels renum [hotelname] [oldnum] [newnum]**|Admin|Renumbers specified room
 |**/hotels reload**|Admin|Reloads all Hotels configuration files
 |**/hotels remove [hotelname] [playername]**|Admin|Removes specified player from being owner of specified room

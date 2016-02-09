@@ -1,13 +1,10 @@
 # Localisation
 
-## Temporary Chinese language files download
-
-* Simplified Chinese [Click here](https://raw.githubusercontent.com/gvlfm78/BukkitHotels/master/locale-zhCN.yml)
-* Traditional Chinese [Click here](https://raw.githubusercontent.com/gvlfm78/BukkitHotels/master/locale-zhTW.yml)
-
 ## How to change language
 
 Go to the config.yml and change the value of **language:** to any of the available languages.
+
+If you choose a language that uses special characters other than Latin characters, it will only work on Linux.
 
 If you have modified the locale and don't want the plugin to interfere with it, set the value to _custom_
 

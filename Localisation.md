@@ -4,8 +4,6 @@
 
 Go to the config.yml and change the value of **language:** to any of the available languages.
 
-If you choose a language that uses special characters other than Latin characters, it will only work on Linux.
-
 If you have modified the locale and don't want the plugin to interfere with it, set the value to _custom_
 
 ## Add a new language
@@ -15,4 +13,3 @@ To translate Hotels to another language, simply take the _locale.yml_ located in
 ## Languages in plan to be added
 * Spanish
 * Russian
-* Esperanto

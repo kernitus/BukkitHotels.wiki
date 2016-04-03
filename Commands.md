@@ -2,7 +2,7 @@
 
 | Command      | User/Admin    | Description
 |:-------------|:-------------:|:-----------
-|**/hotels**     | Admin | Shows how to access other features
+|**/hotels**     | User | Shows how to access other features
 |**/hotels help**      | User      |   Shows help pages
 |**/hotels commands** | User      |    Shows available commands (depending on permissions)
 |**/hotels friend/f [add/remove] [hotelName] [roomNum] [playerName]**|User|Adds/removes player from the friend list for specified rented room - Player will be able to access the room like the owner

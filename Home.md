@@ -1,3 +1,7 @@
 Welcome to the BukkitHotels wiki!
 
-You can find help on installing this plugin over at the [Spigot page](http://www.spigotmc.org/resources/hotels.2047/).
+This wiki is up to date with Hotels v0.6.
+
+You can navigate the wiki using the link to your right.
+
+You can find help on installing this plugin over at the [Spigot page](http://www.spigotmc.org/resources/hotels.2047/) or on the [BukkitDev page](http://dev.bukkit.org/bukkit-plugins/hotels/).

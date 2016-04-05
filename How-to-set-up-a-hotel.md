@@ -56,8 +56,8 @@ This is what it would change to:
 
 Don't worry, reception signs update themselves every two minutes to have an accurate count of total and free rooms, and they can also be updated manually by right-clicking on them.
 
-### Video Showcase (a bit outdated, but still valid)
+### Video Showcase (updated to Hotels 0.6)
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=L9j2aJHh-CQ
-" target="_blank"><img src="http://img.youtube.com/vi/L9j2aJHh-CQ/0.jpg" 
+<a href="https://youtu.be/WtL7CW8N4OQ
+" target="_blank"><img src="https://i.ytimg.com/vi/WtL7CW8N4OQ/default.jpg" 
 alt="Hotels Showcase" width="240" height="180" border="10" /></a>

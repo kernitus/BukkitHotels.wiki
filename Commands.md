@@ -1,7 +1,7 @@
 # Commands
 
 | Command      | User/Admin    | Description
-|:-------------:|:-------------:|:-----------:
+|:-------|:-------------:|:-----------
 |**/ht**     | User | Shows how to access other features
 |**/ht help**      | User      |   Shows help pages
 |**/ht commands** | User      |    Shows available commands (depending on permissions)

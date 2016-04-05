@@ -24,5 +24,6 @@
 |**/ht buyh [hotelName]**|User|Buys hotel off of hotel owner if the owner offered it for sale to you
 |**/ht reload**|Admin|Reloads all Hotels configuration files
 |**/ht remove [hotelName] [playerName]**|Admin|Removes specified player from being owner of specified room
+|**/rg f [hotel-hotelName|hotel-hotelName-roomNum] [flag] [flagValue]|Admin|Example: _/rg f hotel-banana greeting &gWelcome to the banana hotel_ or _/rg f hotel-banana-13 farewell &rCome back soon to room 13 of the Banana hotel!_ With this command you can change the value of any flag on the hotel and room regions
 
 Most of these commands change in functionality depending on whether the user has the **.user** or **.admin** permission. More information is available on the [permissions page](https://github.com/gvlfm78/BukkitHotels/wiki/Permissions).

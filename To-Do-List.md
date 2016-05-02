@@ -8,5 +8,7 @@
 * **Extra Stuff:** (to be added after full release)
   * Pre-built hotels
   * Hotels API for plugins to be able to hook into it
+  * Integrated support for GUIs
+  * Citizens support for adding villagers as receptioners
 
 Any other suggestions? Write it in the comments section on [Bukkit](http://dev.bukkit.org/bukkit-plugins/hotels/) or on [Spigot](https://www.spigotmc.org/resources/hotels.2047/).

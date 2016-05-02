@@ -3,6 +3,8 @@
 * **Sign Stuff:**
 * **Various Commands:**
 * **Other Stuff:**
+  * Allow sale of rooms
+  * Allow room state to be saved and reset every rent expiry
   * Supporting touchscreen holograms
   * Room service: Everyday in a specific chest in player room some items will appear. This is set per-hotel
 * **Extra Stuff:** (to be added after full release)

@@ -10,7 +10,6 @@ If you have modified the locale and don't want the plugin to interfere with it, 
 
 To translate Hotels to another language, simply take the _locale.yml_ located in the plugins/Hotels folder and change the values to another language, then you can send it to me if you wish for it to be included into the next version of the plugin.
 
-## Languages to be added in Hotels 0.6.1
-* Russian
-* French
+## Languages in plan to be added (translator needed!)
 * Spanish
+* German

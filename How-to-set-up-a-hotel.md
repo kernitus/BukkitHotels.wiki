@@ -59,11 +59,13 @@ Don't worry, reception signs update themselves every two minutes to have an accu
 ### Video Showcases (updated to Hotels 0.6)
 
 **English (by gvlfm78):**
+
 <a href="https://youtu.be/WtL7CW8N4OQ
 " target="_blank"><img src="https://i.ytimg.com/vi/WtL7CW8N4OQ/default.jpg" 
 alt="Hotels Showcase" width="240" height="180" border="10" /></a>
 
 **German (by Mamuschkas):**
+
 <a href="https://youtu.be/rLi78SfWjiw
 " target="_blank"><img src="https://i.ytimg.com/vi/rLi78SfWjiw/hqdefault.jpg?custom=true&w=196&h=110&stc=true&jpg444=true&jpgq=90&sp=68&sigh=x6gRgpylQqDzd8tPRWl2KM4MYaA" 
 alt="Hotels Showcase" width="240" height="180" border="10" /></a>

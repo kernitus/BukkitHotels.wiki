@@ -1,5 +1,14 @@
 # Localisation
 
+## Currently available languages
+
+* English (U.K.)
+* Italian (Italiano)
+* Russian (Русский)
+* French (Français)
+* Simplified Chinese
+* Traditional Chinese
+
 ## How to change language
 
 Go to the config.yml and change the value of **language:** to any of the available languages.

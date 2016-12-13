@@ -19,6 +19,7 @@ Permission|Description
 **`hotels.rename.user`**|Allows you to rename a hotel you own and connected rooms and signs
 **`hotels.renumber.user`**|Allows you to renumber a room and connected signs if in a hotel you own
 **`hotels.sell.hotel`**|Allows you to offer for sale your hotel to another player
+**`hotels.sell.room`**|Allows you to offer for sale your room to another player
 **At least `worldedit.selection.pos` or `worldedit.selection.*`**|Allows you to make a worldedit selection
 
 ## Admin Permissions

@@ -21,6 +21,8 @@
 |**/ht rename/ren [oldName] [newName]**|User|Renames specified hotel
 |**/ht renum [hotelName] [oldNum] [newNum]**|User|Renumbers specified room
 |**/ht sellh [hotelName] [playerName] [price]**|User|Offers for sale your hotel to specified user
+|**/ht buyr [hotelName] [roomNum]**|User|Buys room off of room owner if they offered it for sale to you
+|**/ht sellr [hotelName] [roomNum] [playerName] [price]**|User|Offers for sale your room to specified user
 |**/ht buyh [hotelName]**|User|Buys hotel off of hotel owner if the owner offered it for sale to you
 |**/ht reload**|Admin|Reloads all Hotels configuration files
 |**/ht remove [playerName] [hotelName] [roomNum]**|Admin|Removes specified player from being owner of specified room

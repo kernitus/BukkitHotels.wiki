@@ -2,12 +2,13 @@
 
 ## Currently available languages
 
-* English (U.K.)
-* Italian (Italiano)
-* Russian (Русский)
-* French (Français)
-* Simplified Chinese
-* Traditional Chinese
+* English (U.K.) by gvlfm78
+* Italian (Italiano) by gvlfm78
+* Russian (Русский) by a friend
+* French (Français) by a friend, corrected by turgeon97
+* Spanish (Español) by theismarius
+* Simplified Chinese by NOBUTTS
+* Traditional Chinese by NOBUTTS
 
 ## How to change language
 
@@ -21,4 +22,3 @@ To translate Hotels to another language, simply take the _locale.yml_ from [here
 
 ## Languages in plan to be added (translators needed!)
 * German (**Mamuschkas** said he would do it, but then disappeared. Then Aimshock said he was working on it, then disappeared. Then mclucario took up his work, then disappeared. Then Aimshock came back to finish his work, never heard from either since)
-* Spanish (theismarius is working on this one)

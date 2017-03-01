@@ -20,6 +20,10 @@ Permission|Description
 **`hotels.renumber.user`**|Allows you to renumber a room and connected signs if in a hotel you own
 **`hotels.sell.hotel`**|Allows you to offer for sale your hotel to another player
 **`hotels.sell.room`**|Allows you to offer for sale your room to another player
+**`hotels.buy.hotel`**|Allows you to purchase a hotel from another player
+**`hotels.buy.room`**|Allows you to purchase a room from another player
+**`hotels.reset.toggle`**|Allows you to toggle specific rooms' resetting on rent expiry
+**`hotels.reset.reset`**|Allows you to reset a room
 **At least `worldedit.selection.pos` or `worldedit.selection.*`**|Allows you to make a worldedit selection
 
 ## Admin Permissions

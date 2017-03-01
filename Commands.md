@@ -30,4 +30,4 @@
 |**/ht resetroom \<hotelName\> \<roomNum\>**|Admin|Resets room as if it had just been unrented
 |**/rg f \<hotel-hotelName\|hotel-hotelName-roomNum\> \<flag\> \<flagValue\>**|Admin|Example: _/rg f hotel-banana greeting &gWelcome to the banana hotel_ or _/rg f hotel-banana-13 farewell &rCome back soon to room 13 of the Banana hotel!_ With this command you can change the value of any flag on the hotel and room regions
 
-Most of these commands change in functionality depending on whether the user has the **.user** or **.admin** permission. More information is available on the <permissions page>(https://github.com/gvlfm78/BukkitHotels/wiki/Permissions).
+Most of these commands change in functionality depending on whether the user has the **.user** or **.admin** permission. More information is available on the [permissions page](https://github.com/gvlfm78/BukkitHotels/wiki/Permissions).

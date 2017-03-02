@@ -7,8 +7,8 @@
 * Russian (Русский) by a friend
 * French (Français) by a friend, corrected by turgeon97
 * Spanish (Español) by theismarius
-* Simplified Chinese by NOBUTTS
-* Traditional Chinese by NOBUTTS
+* Simplified Chinese (简体中文) by NOBUTTS
+* Traditional Chinese by (繁體中文) NOBUTTS
 
 ## How to change language
 

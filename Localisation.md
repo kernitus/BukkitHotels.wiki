@@ -23,4 +23,4 @@ Make sure not to change the values in the %% as they are variables, the values a
 You should change the stuff in the <> and [] brackets.
 
 ## Languages in plan to be added (translators needed!)
-* German (**Mamuschkas** said he would do it, but then disappeared. Then Aimshock said he was working on it, then disappeared. Then mclucario took up his work, then disappeared. Then Aimshock came back to finish his work, never heard from either since)
+* German by StandybyGamer

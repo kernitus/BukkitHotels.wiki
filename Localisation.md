@@ -6,7 +6,7 @@
 * Italian (Italiano) by gvlfm78
 * Russian (Русский) by a friend
 * Spanish (Español) by theismarius
-* German (Deutsche) by StandbyGamer
+* German (Deutsch) by StandbyGamer
 * French (Français) by a friend, corrected by turgeon97
 * Simplified Chinese (简体中文) by NOBUTTS
 * Traditional Chinese by (繁體中文) NOBUTTS

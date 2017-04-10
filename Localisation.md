@@ -5,8 +5,9 @@
 * English (U.K.) by gvlfm78
 * Italian (Italiano) by gvlfm78
 * Russian (Русский) by a friend
-* French (Français) by a friend, corrected by turgeon97
 * Spanish (Español) by theismarius
+* German (Deutsche) by StandbyGamer
+* French (Français) by a friend, corrected by turgeon97
 * Simplified Chinese (简体中文) by NOBUTTS
 * Traditional Chinese by (繁體中文) NOBUTTS
 
@@ -23,4 +24,5 @@ Make sure not to change the values in the %% as they are variables, the values a
 You should change the stuff in the <> and [] brackets.
 
 ## Languages in plan to be added (translators needed!)
-* German by StandybyGamer
+* Dutch by troplolBE
+* Thai by iDeactivateMC

@@ -20,7 +20,7 @@ If you have modified the locale and don't want the plugin to interfere with it, 
 ## Add a new language
 
 Hotels is now on [PoEditor.com](https://poeditor.com/join/project/JZCEZoYecm), for easier localisation management. If you want to contribute to the translations simply click [this link](https://poeditor.com/join/project/JZCEZoYecm).  
-**A few things to keep in mind:  **
+**A few things to keep in mind:**  
 Make sure not to change the values in the %% as they are variables, the values after the & symbols as they are colour codes, and the initial word of each line that looks like _this:_  
 You should change the stuff in the <> and [] brackets.
 

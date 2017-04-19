@@ -1,13 +1,8 @@
-* **Main Project:**
-* **Hotel Creation Mode:**
-* **Sign Stuff:**
-* **Various Commands:**
-* **Other Stuff:**
-  * Supporting touchscreen holograms
-  * Room service: Everyday in a specific chest in player room some items will appear. This is set per-hotel
-  * Pre-built hotels
-  * Hotels API for plugins to be able to hook into it
-  * Integrated support for GUIs
-  * Citizens support for adding villagers as receptionists
+* Supporting touchscreen holograms
+* Room service: Everyday in a specific chest in player room some items will appear. This is set per-hotel
+* Pre-built hotels
+* Hotels API for plugins to be able to hook into it
+* Integrated support for GUIs
+* Citizens support for adding villagers as receptionists
 
 Any other suggestions? Create a ticket labelled as "enhancement" here on GitHub.

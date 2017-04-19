@@ -10,7 +10,7 @@
 * French (Français) by a friend, corrected by turgeon97
 * Simplified Chinese (简体中文) by NOBUTTS
 * Traditional Chinese by (繁體中文) NOBUTTS
-* Polish (polski) by Kamilkime
+* Polish (Polski) by Kamilkime
 
 ## How to change language
 

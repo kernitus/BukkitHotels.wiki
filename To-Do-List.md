@@ -10,4 +10,4 @@
   * Integrated support for GUIs
   * Citizens support for adding villagers as receptionists
 
-Any other suggestions? Write it in the comments section on [Bukkit](http://dev.bukkit.org/bukkit-plugins/hotels/) or on [Spigot](https://www.spigotmc.org/resources/hotels.2047/).
+Any other suggestions? Create a ticket labelled as "enhancement" here on GitHub.

@@ -10,6 +10,7 @@
 * French (Français) by a friend, corrected by turgeon97
 * Simplified Chinese (简体中文) by NOBUTTS
 * Traditional Chinese by (繁體中文) NOBUTTS
+* Polish (polski) by Kamilkime
 
 ## How to change language
 
@@ -24,6 +25,6 @@ Hotels is now on [PoEditor.com](https://poeditor.com/join/project/JZCEZoYecm), f
 Make sure not to change the values in the %% as they are variables, the values after the & symbols as they are colour codes, and the initial word of each line that looks like _this:_  
 You should change the stuff in the <> and [] brackets.
 
-## Languages in plan to be added (translators needed!)
+## Languages in plan to be added
 * Dutch by troplolBE
 * Thai by iDeactivateMC

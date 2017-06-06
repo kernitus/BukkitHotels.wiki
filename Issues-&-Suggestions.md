@@ -1,0 +1,9 @@
+If you are having an issue with Hotels or a suggestion you can create new ticket [here](https://github.com/gvlfm78/BukkitHotels/issues).
+
+**In order to have your issue solved faster, please include in bug reports:**
+* Version of Bukkit/Spigot (e.g. Spigot 1.11.2 R0.1 SNAPSHOT)
+* Version of Hotels plugin (e.g. 1.0.2)
+* Copy of your config.yml (e.g. using [Pastebin](https://pastebin.com/))
+* Copy of full console error, if any (e.g. using [Pastebin](https://pastebin.com/))
+
+**If submitting a suggestion select the "enhancement" tag so I know immediately**

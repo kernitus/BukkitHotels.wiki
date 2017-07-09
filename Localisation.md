@@ -2,10 +2,12 @@
 
 ## Currently available languages
 
+Always up-to-date list of languages and contributors available [here](https://poeditor.com/join/project/JZCEZoYecm)
+
 * English (U.K.) by gvlfm78
 * Italian (Italiano) by gvlfm78
-* Russian (Русский) by a friend
-* Spanish (Español) by theismarius
+* Russian (Русский) by a friend and SPY_me
+* Spanish (Español) by theismarius and any others
 * German (Deutsch) by StandbyGamer
 * French (Français) by a friend, corrected by turgeon97
 * Simplified Chinese (简体中文) by NOBUTTS
@@ -20,7 +22,7 @@ If you have modified the locale and don't want the plugin to interfere with it, 
 
 ## Add a new language
 
-Hotels is now on [PoEditor.com](https://poeditor.com/join/project/JZCEZoYecm), for easier localisation management. If you want to contribute to the translations simply click [this link](https://poeditor.com/join/project/JZCEZoYecm).  
+Hotels is now on [PoEditor.com](https://poeditor.com/join/project/JZCEZoYecm), for easier localisation management. If you want to contribute to the translations simply click [this link](https://poeditor.com/join/project/JZCEZoYecm). You will get notified when there are new strings to translate.  
 **A few things to keep in mind:**  
 Make sure not to change the values in the %% as they are variables, the values after the & symbols as they are colour codes, and the initial word of each line that looks like _this:_  
 You should change the stuff in the <> and [] brackets.

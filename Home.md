@@ -1,6 +1,6 @@
 Welcome to the BukkitHotels wiki!
 
-This wiki is up to date with Hotels v1.0.3
+This wiki is up to date with Hotels v1.1.0
 
 You can navigate the wiki using the links on the side.
 

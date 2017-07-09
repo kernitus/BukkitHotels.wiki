@@ -8,7 +8,7 @@
 |**/ht friend\|f \<add\|remove\> \<hotelName\> \<roomNum\> \<playerName\>**|User|Adds/removes player from the friend list for specified rented room - Player will be able to access the room like the owner
 |**/ht friend\|f \<list\> \<hotelName\> \<roomNum\>**|User|Lists players in the friend list for specified rented room
 |**/ht helper\|h \<add\|remove\> \<hotelName\> \<playerName\>**|User|Adds/removes player from the helper list for specified hotel - Player will be able to edit the hotel like the owner and help them build it
-|**/ht helper\|h \<list\> \<hotelName\> **|User|Lists players in the helper list for specified hotel
+|**/ht helper\|h \<list\> \<hotelName\>**|User|Lists players in the helper list for specified hotel
 |**/ht sethome**|User|Allows you to set a hotel home and default room home if in creation mode, else a user home for their rented room
 |**/ht home\|hm \<hotelName\> [roomNum]**|User|Allows you to teleport to a hotel or room home
 |**/ht list [worldName]**|User|Lists all hotels in current/specified world
@@ -26,7 +26,7 @@
 |**/ht buyr \<hotelName\> \<roomNum\>**|User|Buys room off of room owner if they offered it for sale to you
 |**/ht sellr \<hotelName\> \<roomNum\> \<playerName\> \<price\>**|User|Offers for sale your room to specified user
 |**/ht buyh \<hotelName\>**|User|Buys hotel off of hotel owner if the owner offered it for sale to you
-|**/room \<hotelName\> \<\time\> \<price\> \<roomNum\>**|User|Look towards sign, sets up room for you
+|**/room \<hotelName\> \<time\> \<price\> \<roomNum\>**|User|Look towards sign, sets up room for you
 |**/ht reload**|Admin|Reloads all Hotels configuration files
 |**/ht remove \<playerName\> \<hotelName\> \<roomNum\>**|Admin|Removes specified player from being owner of specified room
 |**/ht roomreset \<hotelName\> \<roomNum\>**|Admin|Toggles resetting upon unrent for specified room

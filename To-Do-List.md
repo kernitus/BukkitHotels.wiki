@@ -1,4 +1,3 @@
-* Config to change the description of /ht command
 * Supporting touchscreen holograms
 * Room service: Everyday in a specific chest in player room some items will appear. This is set per-hotel
 * Pre-built hotels

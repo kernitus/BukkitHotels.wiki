@@ -6,4 +6,4 @@ If you are having an issue with Hotels or a suggestion you can create new ticket
 * Copy of your config.yml (e.g. using [Pastebin](https://pastebin.com/))
 * Copy of full console error, if any (e.g. using [Pastebin](https://pastebin.com/))
 
-**If submitting a suggestion select the "enhancement" tag so I know immediately**
+**If submitting a suggestion add [Enchancement] to the start of the title so I know immediately**

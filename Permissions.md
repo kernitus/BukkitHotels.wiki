@@ -10,7 +10,7 @@ Permission|Description
 **`hotels.list.rooms`**|Allows you to see a list of all rooms in specified hotel
 **`hotels.friend`**|Allows you to add/remove friends to/from your rented rooms
 **`hotels.helper`**|Allows you to add/remove helpers to/from your hotels
-**`hotels.createmode.user`**|Allows you to enter hotel creation mode without advanced functionality
+**`hotels.creationmode`**|Allows you to enter hotel creation mode
 **`hotels.create.user`**|Allows you to create a hotel within hotel ownership limit in config.yml
 **`hotels.sign.create.user`**|Allows you to create hotel room signs in hotels you own
 **`hotels.delete.user`**|Allows you to delete a hotel you own and connected rooms and signs if there are no renters
@@ -32,7 +32,6 @@ Permission|Description
 **`hotels.*`**|Access to all Hotels commands
 **`hotels.check.others`**|Allows you to see stats about other player's rented rooms
 **`hotels.reload`**|Allows you to reload Hotels configuration files
-**`hotels.createmode.admin`**|Allows you to enter hotel creation mode with advanced functionality
 **`hotels.create.admin`**|Allows you to create a hotel
 **`hotels.sign.create.admin`**|Allows you to create hotel room signs in any hotel
 **`hotels.remove`**|Allows you to remove a player as a renter of a room

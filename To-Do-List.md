@@ -3,6 +3,6 @@
 * Pre-built hotels
 * Proper Hotels API for plugins to be able to hook into it
 * Integrated support for GUIs
-* Citizens support for adding villagers as receptionists
+* Citizens 2 support for adding villagers as receptionists
 
 Any other suggestions? Create a ticket labelled as "enhancement" here on GitHub.

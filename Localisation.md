@@ -4,8 +4,8 @@
 
 Always up-to-date list of languages and contributors available [here](https://poeditor.com/join/project/JZCEZoYecm)
 
-* English (U.K.) by gvlfm78
-* Italian (Italiano) by gvlfm78
+* English (U.K.) by kernitus
+* Italian (Italiano) by kernitus
 * Russian (Русский) by a friend and SPY_me
 * Spanish (Español) by theismarius and many others
 * German (Deutsch) by StandbyGamer

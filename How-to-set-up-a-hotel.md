@@ -65,7 +65,7 @@ Don't worry, reception signs update themselves every time there is a room change
 
 ### Video Showcases (updated to Hotels 0.6)
 
-**English (by gvlfm78):**
+**English (by kernitus):**
 
 <a href="https://youtu.be/WtL7CW8N4OQ
 " target="_blank"><img src="https://i.ytimg.com/vi/WtL7CW8N4OQ/default.jpg" 

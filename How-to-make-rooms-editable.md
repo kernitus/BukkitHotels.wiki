@@ -1,4 +1,4 @@
-Hotels supports having room renters be able to edit their rooms, placing and breaking blocks etc.
+Hotels supports having room renters be able to edit their rooms (placing and breaking blocks etc.) 
 
 Hotels also supports having the room state be saved when the room is rented with an option in the config.yml or through the _/ht roomreset_ command for individual rooms, and then restored when the room is unrented.
 

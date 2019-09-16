@@ -1,6 +1,7 @@
 ## Gringotts
 You can use the Gringotts plugin instead of Essentials as an economy plugin to use items instead of money.
 
+
 ## Receptioners
 If you wish to have NPCs as receptioners you will need the following plugins:
 * [Citizens 2](http://dev.bukkit.org/bukkit-plugins/citizens/)
